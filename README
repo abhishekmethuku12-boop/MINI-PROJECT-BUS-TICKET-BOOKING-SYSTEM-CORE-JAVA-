@@ -1,0 +1,31 @@
+CV Bus Travels - Java CLI Ticket Booking System
+
+Brief
+-----
+A small Java console application that simulates a bus ticket booking system. You can
+1.search buses, 
+2.view seat layouts
+3.book multiple seats
+4.simulate wallet payments (PhonePe/GPay/Paytm)
+5.view bookings
+5.cancel tickets.
+
+Compile & Run
+-------------
+From the project root (Terminal):
+
+java -cp bin com.entities.mainflow.Main
+```
+
+Key Features
+------------
+- In-memory data (no DB); buses are defined in `src/com/database/Database.java`.
+- Multi-seat booking and seat-selection flow.
+- Wallet payment simulation: no real UPI required; payments are simulated and accept PhonePe/GPay/Paytm.
+- View bookings and cancel tickets (refund message simulated).
+- Console-friendly formatting and simple ticket details output.
+
+Notes
+-----
+- Ticket-number generation is basic and can be improved to be unique.
+- This is a demo app for learning and should not be used for real payments.
